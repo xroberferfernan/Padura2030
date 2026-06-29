@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380">
+  <defs>
+    <linearGradient id="stg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#071320"/>
+      <stop offset="100%" style="stop-color:#102d52"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="380" fill="url(#stg)"/>
+  <!-- Pitch -->
+  <ellipse cx="300" cy="280" rx="260" ry="80" fill="#1a4a7a" opacity="0.4"/>
+  <ellipse cx="300" cy="270" rx="240" ry="65" fill="#102d52"/>
+  <ellipse cx="300" cy="270" rx="240" ry="65" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.18"/>
+  <!-- Stands arch -->
+  <path d="M20,280 Q20,80 300,60 Q580,80 580,280" fill="none" stroke="#1d5fa8" stroke-width="38" opacity="0.55"/>
+  <path d="M40,280 Q40,100 300,82 Q560,100 560,280" fill="none" stroke="#102d52" stroke-width="18" opacity="0.5"/>
+  <!-- Floodlights gold -->
+  <circle cx="60" cy="120" r="8" fill="#c9a84c" opacity="0.9"/>
+  <circle cx="540" cy="120" r="8" fill="#c9a84c" opacity="0.9"/>
+  <circle cx="160" cy="75" r="6" fill="#c9a84c" opacity="0.7"/>
+  <circle cx="440" cy="75" r="6" fill="#c9a84c" opacity="0.7"/>
+  <!-- Light rays -->
+  <line x1="60" y1="120" x2="300" y2="270" stroke="#c9a84c" stroke-width="1" opacity="0.08"/>
+  <line x1="540" y1="120" x2="300" y2="270" stroke="#c9a84c" stroke-width="1" opacity="0.08"/>
+  <!-- Pitch markings -->
+  <ellipse cx="300" cy="270" rx="70" ry="30" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.3"/>
+  <line x1="300" y1="205" x2="300" y2="335" stroke="#ffffff" stroke-width="1.5" opacity="0.3"/>
+  <!-- White accent stripes on stands -->
+  <path d="M20,280 Q20,80 300,60 Q580,80 580,280" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.06"/>
+  <text x="300" y="324" font-size="14" fill="#c9a84c" text-anchor="middle" font-family="Arial Black,sans-serif" letter-spacing="3" opacity="0.9">INSTALACIONES CD PADURA</text>
+</svg>
